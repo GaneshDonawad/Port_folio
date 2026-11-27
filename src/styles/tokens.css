@@ -1,0 +1,15 @@
+:root {
+  --color-paper: #f7f8f2;
+  --color-ink: #23271f;
+  --color-muted: #59654d;
+  --color-line: #dce0d3;
+  --color-lime: #d0f15c;
+  --color-deep: #253322;
+  --font-body: 'Manrope Variable', sans-serif;
+  --font-display: 'Space Grotesk Variable', sans-serif;
+  --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  --page-gutter: clamp(24px, 5.25vw, 100px);
+  --radius-pill: 999px;
+  --header-height: 94px;
+  color-scheme: light;
+}
